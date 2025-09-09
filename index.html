@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruit CRM</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/global.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Hamburger -->
+  <i class="fa-solid fa-bars hamburger" onclick="toggleMobileSidebar()"></i>
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <!-- First column -->
+    <div class="first-col" id="firstCol">
+      <div class="logo">
+        <img src="./images/logo.png" alt="Recruit CRM">
+      </div>
+      <div class="first-col-buttons">
+        <div>
+          <button onclick="selectFirstCol(this,'Dashboard')" class="active"><i class="fa-solid fa-house"></i></button>
+          <button onclick="selectFirstCol(this,'Tasks')"><i class="fa-solid fa-file-lines"></i></button>
+        </div>
+        <div>
+          <button onclick="selectFirstCol(this,'settings')"><i class="fa-solid fa-gear"></i></button>
+          <button onclick="selectFirstCol(this,'proile')"><i class="fa-solid fa-user"></i></button>
+        </div>
+      </div>
+    </div>
+    <!-- Second column -->
+    <div class="second-col" id="secondCol">
+      <div class="sidebar-title-outer">
+        <h3 class="sidebar-title" id="sidebar-title">Dashboard</h3>
+        <button class="toggle-btn" onclick="toggleSidebar()"><i class="fa-solid fa-angle-right"></i></button>
+      </div>
+      <!-- Search box -->
+      <div class="sidebar-search">
+        <span><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" placeholder="Search..."/>
+      </div>
+      <div class="menu" id="menuContainer">
+        <!-- Dynamic menu loads here -->
+      </div>
+    </div>
+  </div>
+  <script src="./js/main.js"></script>
+</body>
+</html>
